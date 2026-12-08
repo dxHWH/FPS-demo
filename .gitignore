@@ -18,3 +18,28 @@ Plugins/*/Intermediate/
 # 其他
 .DS_Store
 *.pdb
+
+# UE 生成的本机编辑器配置
+/*.code-workspace
+/.ignore
+
+# AI Agent 生成的本地讲义、证据与导出资料
+/AGENTS.md
+/FPS_Start_CPP_*.md
+/重构网络UEDemo/
+/daily/
+/notes/
+/review/
+/archive/
+/output/
+/.asset_staging/
+
+# 电子书及其构建目录
+/[Ee]book/
+/[Ee]books/
+/电子书/
+/*.epub
+/*.mobi
+/*.azw
+/*.azw3
+/FPS_Start_CPP_*.pdf
